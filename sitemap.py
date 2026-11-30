@@ -158,6 +158,16 @@ async def sitemap():
             "loc": "https://www.ruosystem.co.ke/blog/why-small-shops-close-in-the-first-year-of-business-in-kenya",
             "priority": "0.8",
             "changefreq": "monthly"
+        },
+        {
+          "loc": "https://www.ruosystem.co.ke/blog/5-mistakes-to-avoid-when-buying-a-pos-system-for-your-cosmetic-shop-in-kenya",
+          "priority": "0.8",
+          "changefreq": "monthly"
+        },
+        {
+          "loc": "https://www.ruosystem.co.ke/blog/5-mistakes-to-avoid-when-buying-a-pos-system-for-your-hardware-shop-in-kenya",
+          "priority": "0.8",
+          "changefreq": "monthly"
         }
     ]
 

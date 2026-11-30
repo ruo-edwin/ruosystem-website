@@ -313,3 +313,11 @@ async def article(request: Request):
         name="posmistakescosmetic.html",
         context={}
     )
+
+@app.get("/blog/5-mistakes-to-avoid-when-buying-a-pos-system-for-your-hardware-shop-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="posmistakehardware.html",
+        context={}
+    )
