@@ -321,3 +321,11 @@ async def article(request: Request):
         name="posmistakehardware.html",
         context={}
     )
+
+@app.get("/blog/why-your-hardware-stocks-never-add-up-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="hardwarestocks.html",
+        context={}
+    )
