@@ -168,6 +168,11 @@ async def sitemap():
           "loc": "https://www.ruosystem.co.ke/blog/5-mistakes-to-avoid-when-buying-a-pos-system-for-your-hardware-shop-in-kenya",
           "priority": "0.8",
           "changefreq": "monthly"
+        },
+        {
+            "loc": "https://www.ruosystem.co.ke/blog/why-your-hardware-stocks-never-add-up-in-kenya",
+            "priority": "0.8",
+            "changefreq": "monthly"
         }
     ]
 
