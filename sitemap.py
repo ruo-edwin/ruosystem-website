@@ -173,9 +173,15 @@ async def sitemap():
             "loc": "https://www.ruosystem.co.ke/blog/why-your-hardware-stocks-never-add-up-in-kenya",
             "priority": "0.8",
             "changefreq": "monthly"
-        }
-    ]
+        },
+        {
 
+         "loc": "https://www.ruosystem.co.ke/blog/why-your-hardware-stocks-never-add-up-in-kenya",
+         "priority": "0.8",
+         "changefreq": "monthly"
+        }
+              
+    ]
     xml = """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 """
