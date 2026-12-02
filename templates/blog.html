@@ -12,139 +12,102 @@ Learn about POS systems, inventory management, retail growth, stock control and 
 <style>
 
 .blog-hero{
-    padding:80px 0 60px;
+    padding:70px 0 30px;
     text-align:center;
-    background:
-    linear-gradient(
-        180deg,
-        #ffffff 0%,
-        #f8f6ff 100%
-    );
-}
-
-.blog-hero span{
-    display:inline-block;
-    padding:8px 18px;
-    background:#f1ebff;
-    color:#6F3FF5;
-    border-radius:100px;
-    font-size:12px;
-    font-weight:700;
 }
 
 .blog-hero h1{
-    font-size:64px;
-    line-height:1.05;
-    margin-top:25px;
+    font-size:48px;
+    line-height:1.1;
     font-weight:800;
+    margin:0;
 }
 
 .blog-hero p{
-    max-width:750px;
-    margin:20px auto 0;
+    max-width:650px;
+    margin:16px auto 0;
     color:#667085;
     font-size:18px;
 }
 
-.categories{
-    padding:40px 0;
+.blog-list{
+    max-width:760px;
+    margin:0 auto;
+    padding:20px 0 60px;
 }
 
-.category-list{
-    display:flex;
-    gap:15px;
-    justify-content:center;
-    flex-wrap:wrap;
-}
-
-.category-list a{
-    padding:12px 20px;
-    border-radius:12px;
-    background:#f9fafb;
-    color:#101828;
-    font-weight:600;
-    border:1px solid #EAECF0;
-}
-
-.category-list a:hover{
-    background:#6F3FF5;
-    color:white;
-}
-
-.blog-grid{
-    padding:20px 0 100px;
-}
-
-.posts{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:30px;
-}
-
-.blog-card{
-    background:white;
-    border-radius:24px;
-    overflow:hidden;
-    border:1px solid #EAECF0;
-    transition:.3s;
-}
-
-.blog-card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 25px 50px rgba(0,0,0,.08);
-}
-
-.blog-card img{
-    width:100%;
-    height:220px;
-    object-fit:cover;
-}
-
-.blog-content{
-    padding:25px;
-}
-
-.blog-tag{
-    color:#6F3FF5;
-    font-size:12px;
-    font-weight:700;
-    letter-spacing:.08em;
-}
-
-.blog-content h3{
-    margin:12px 0;
-    font-size:24px;
-    line-height:1.3;
-}
-
-.blog-content p{
+.blog-count{
     color:#667085;
-    margin-bottom:20px;
+    font-size:14px;
+    padding-bottom:10px;
+    border-bottom:1px solid #EAECF0;
 }
 
-.read-more{
+.blog-list ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+.blog-list li{
+    border-bottom:1px solid #EAECF0;
+}
+
+.blog-list li a{
+    display:block;
+    padding:16px 4px;
+    color:#101828;
+    font-size:18px;
+    font-weight:600;
+    line-height:1.4;
+    text-decoration:none;
+}
+
+.blog-list li a:hover{
     color:#6F3FF5;
-    font-weight:700;
 }
 
-@media(max-width:1000px){
+.blog-cta{
+    max-width:760px;
+    margin:0 auto 100px;
+    padding:30px;
+    background:#f8f6ff;
+    border-radius:16px;
+    text-align:center;
+}
 
-    .posts{
-        grid-template-columns:repeat(2,1fr);
-    }
+.blog-cta h2{
+    font-size:24px;
+    margin:0 0 8px;
+}
 
+.blog-cta p{
+    color:#667085;
+    margin:0 0 20px;
+}
+
+.blog-cta a{
+    display:inline-block;
+    padding:12px 22px;
+    border-radius:10px;
+    font-weight:700;
+    text-decoration:none;
+    margin:4px;
+}
+
+.blog-cta .primary{
+    background:#6F3FF5;
+    color:#fff;
+}
+
+.blog-cta .secondary{
+    border:1px solid #6F3FF5;
+    color:#6F3FF5;
 }
 
 @media(max-width:768px){
-
-    .blog-hero h1{
-        font-size:44px;
-    }
-
-    .posts{
-        grid-template-columns:1fr;
-    }
-
+    .blog-hero h1{ font-size:36px; }
+    .blog-list li a{ font-size:16px; }
 }
 
 </style>
@@ -152,489 +115,72 @@ Learn about POS systems, inventory management, retail growth, stock control and 
 
 {% block content %}
 
+{#
+    TO ADD A NEW BLOG: paste its slug at the TOP of this list (newest first).
+    The slug is the last part of the link, e.g. for
+    https://www.ruosystem.co.ke/blog/pos-vs-excel-for-retail-shops-in-kenya
+    the slug is: pos-vs-excel-for-retail-shops-in-kenya
+    The title shown on the page is made from the slug automatically.
+#}
+{% set posts = [
+    "why-your-hardware-stocks-never-add-up-in-kenya",
+    "5-mistakes-to-avoid-when-buying-a-pos-system-for-your-hardware-shop-in-kenya",
+    "5-mistakes-to-avoid-when-buying-a-pos-system-for-your-cosmetic-shop-in-kenya",
+    "why-small-shops-close-in-the-first-year-of-business-in-kenya",
+    "what-does-a-pos-system-do-for-retail-shops-in-kenya",
+    "how-a-pos-improves-customer-experience-kenya",
+    "cosmetic-shop-losing-money-kenya",
+    "christmas-stocking-guide-for-kenyan-shops",
+    "how-to-track-stock-and-sales-in-small-shop-kenya",
+    "best-pos-system-for-multiple-shop-branches-in-kenya",
+    "pos-vs-excel-for-retail-shops-in-kenya",
+    "can-you-use-a-pos-system-on-your-phone",
+    "best-pos-system-for-small-shops-in-kenya",
+    "how-to-start-a-profitable-cosmetic-shop-in-kenya",
+    "how-much-does-pos-installation-cost-in-kenya",
+    "where-can-l-buy-cosmetic-products-in-wholesale-in-kenya",
+    "best-pos-for-minisupermarkets-in-kenya",
+    "how-much-does-a-pos-system-cost-in-kenya",
+    "choose-pos-system-small-business-kenya",
+    "inventory-management-small-retail-shops-kenya",
+    "best-pos-system-kenya"
+] %}
+
 <section class="blog-hero">
-
     <div class="container">
-
-        <span>RUO SYSTEM BLOG</span>
-
-        <h1>
-            Insights for Growing Businesses
-        </h1>
-
+        <h1>Ruo System Blog</h1>
         <p>
-            Learn how to improve inventory control, increase profits,
-            manage stock better and grow your retail business.
+            Practical guides on POS systems, stock control and profit for retail shops in Kenya.
         </p>
-
     </div>
-
 </section>
 
-<section class="categories">
-
+<section>
     <div class="container">
 
-        <div class="category-list">
+        <nav class="blog-list" aria-label="All blog articles">
 
-            <a href="#">POS Systems</a>
-            <a href="#">Inventory Management</a>
-            <a href="#">Retail Business</a>
-            <a href="#">Profit & Finance</a>
-            <a href="#">Business Technology</a>
+            <div class="blog-count">{{ posts|length }} articles</div>
 
+            <ul>
+                {% for slug in posts %}
+                {% set t = slug.replace('-', ' ').replace('pos', 'POS').replace('kenya', 'Kenya').replace(' l ', ' I ') %}
+                <li>
+                    <a href="/blog/{{ slug }}">{{ t[0]|upper ~ t[1:] }}</a>
+                </li>
+                {% endfor %}
+            </ul>
+
+        </nav>
+
+        <div class="blog-cta">
+            <h2>See how Ruo System works in your shop</h2>
+            <p>Cloud POS and stock control for Kenyan retail shops.</p>
+            <a class="primary" href="/demo">See the System</a>
+            <a class="secondary" href="https://wa.me/254714675719">Chat on WhatsApp</a>
         </div>
 
     </div>
-
-</section>
-
-<section class="blog-grid">
-
-    <div class="container">
-
-        <div class="posts">
-
-            <!-- BLOG 1 -->
-
-            <article class="blog-card">
-
-                <img src="/static/images/pos system kenya.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        POS SYSTEMS
-                    </span>
-
-                    <h3>
-                        Best POS System for Retail Shops in Kenya
-                    </h3>
-
-                    <p>
-                        Discover what features to look for when choosing a POS system.
-                    </p>
-
-                    <a href="/blog/best-pos-system-for-retail-shops-in-kenya"
-                       class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- BLOG 2 -->
-
-            <article class="blog-card">
-
-                <img src="/static/images/stocks count.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        INVENTORY
-                    </span>
-
-                    <h3>
-                        How to Manage Inventory in a Small Retail Shop in Kenya
-                    </h3>
-
-                    <p>
-                        Learn practical ways to reduce inventory losses.
-                    </p>
-
-                    <a href="/blog/inventory-management-system-for-retail-shops-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- BLOG 3 -->
-
-            <article class="blog-card">
-
-                <img src="/static/images/poscostkenya.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        POS COSTS
-                    </span>
-
-                    <h3>
-                        How much does a POS System Cost in Kenya?
-                    </h3>
-
-                    <p>
-                        traditional vs cloud-based POS systems and their costs in Kenya.
-                    </p>
-
-                    <a href="/blog/how-much-does-a-pos-system-cost-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- BLOG 4 -->
-
-            <article class="blog-card">
-
-                <img src="/static/images/bestminisupermarket.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Mini-supermarkets
-                    </span>
-
-                    <h3>
-                        Best POS System for Mini-supermarkets in Kenya
-                    </h3>
-
-                    <p>
-                        Discover the top POS system tailored for mini-supermarkets in Kenya.
-                    </p>
-
-                    <a href="/blog/best-pos-for-minisupermarkets-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-              
-
-            <!-- BLOG 5 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                        Inventory Management System for Beauty Shops in Kenya
-                    </h3>
-
-                    <p>
-                        Discover how to manage inventory and sales in beauty and cosmetic shops in Kenya with the right POS system.
-                    </p>
-                    <a href="/blog/inventory-management-system-for-beauty-shops-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-              <!-- BLOG 6 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                        how much does it cost to start a cosmetic shop in Kenya?
-                    </h3>
-
-                    <p>
-                        Learn about the costs involved in starting a cosmetic shop in Kenya, including inventory, equipment, and operational expenses.
-                    <a href="/blog/how-much-does-it-cost-to-start-a-cosmetic-shop-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-              <!-- BLOG 7 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                        Where Can I Buy Beauty Products in Bulk in Nairobi?
-                    </h3>
-
-                    <p>
-                        Learn about where you can buy beauty products in wholes sale prices in kenya
-                    <a href="/blog/where-can-l-buy-cosmetic-products-in-wholesale-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-
-              <!-- BLOG 8 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                         How Much Does POS Installation Cost in Kenya? 
-                    </h3>
-
-                    <p>
-                        Learn about the costs associated with installing a POS system in Kenya, including hardware, software, and implementation expenses.
-                    <a href="/blog/how-much-does-pos-installation-cost-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-              <!-- BLOG 8 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                         How to start a profitable cosmetic shop in Kenya
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/how-to-start-a-profitable-cosmetic-shop-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-                      <!-- BLOG 9 -->
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                         The best POS system for small Businesses in Kenya
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/best-pos-system-for-small-shops-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        Beauty & Cosmetic Shops
-                    </span>
-
-                    <h3>
-                         Can you use a POS system on your phone?
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/can-you-use-a-pos-system-on-your-phone" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        pos vs excel
-                    </span>
-
-                    <h3>
-                         POS vs Excel for Retail Shops in Kenya
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/pos-vs-excel-for-retail-shops-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        MULTIPLE BRANCHES
-                    </span>
-
-                    <h3>
-                         Best POS System for Multiple Shop Branches in Kenya
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/best-pos-system-for-multiple-shop-branches-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        small businesses
-                    </span>
-
-                    <h3>
-                         How to Track Stock and Sales in a Small Shop in Kenya
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/how-to-track-stock-and-sales-in-small-shop-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-            
-            
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <span class="blog-tag">
-                        small businesses
-                    </span>
-
-                    <h3>
-                         POS FOR COSMETIC STORES IN KENYA
-                    </h3>
-
-                    <p>
-                        .
-                    <a href="/blog/pos-for-cosmetic-stores-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-            <article class="blog-card">
-
-                <img src="/static/images/beautyshoppos.webp" loading="lazy">
-
-                <div class="blog-content">
-
-                    <a href="/blog/why-your-hardware-stocks-never-add-up-in-kenya" class="read-more">
-
-                        Read Article →
-
-                    </a>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
-
 </section>
 
 {% endblock %}
