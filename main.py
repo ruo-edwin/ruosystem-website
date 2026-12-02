@@ -329,3 +329,11 @@ async def article(request: Request):
         name="hardwarestocks.html",
         context={}
     )
+
+@app.get("/blog/5-evidence-backed-ways-to-increase-sales-in-your-retail-shop-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="waystoincreasesales.html",
+        context={}
+    )
