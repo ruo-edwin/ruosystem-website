@@ -337,3 +337,11 @@ async def article(request: Request):
         name="waystoincreasesales.html",
         context={}
     )
+
+@app.get("/blog/challenges-facing-mini-supermarkets-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="mini-supermarket-challenges-kenya.html",
+        context={}
+    )
