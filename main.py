@@ -345,3 +345,11 @@ async def article(request: Request):
         name="mini-supermarket-challenges-kenya.html",
         context={}
     )
+
+@app.get("/blog/what-hardware-do-you-need-to-run-a-pos-system-in-your-retail-shop-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="posrequirements.html",
+        context={}
+    )
