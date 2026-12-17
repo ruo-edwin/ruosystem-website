@@ -353,3 +353,12 @@ async def article(request: Request):
         name="posrequirements.html",
         context={}
     )
+
+@app.get("/blog/weighing-scale-barcode-scanner-for-retail-shops-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="sell-by-weight-pos-kenya.html",
+        context={}
+    )
+
