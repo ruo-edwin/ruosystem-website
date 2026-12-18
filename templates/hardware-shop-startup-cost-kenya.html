@@ -1,0 +1,414 @@
+{% extends "base.html" %}
+
+{% block title %}How Much Does It Cost to Start a Hardware Shop in Kenya? (2026) | Ruo{% endblock %}
+
+{% block description %}Hardware shop start-up costs in Kenya: stock, rent, permits and working capital, with 2026 prices, a free budget calculator and how to protect your stock.{% endblock %}
+
+{% block keywords %}start a hardware shop in kenya cost, how much capital to start a hardware in kenya, hardware shop start-up capital kenya, hardware business in kenya, cost of starting a hardware shop, hardware shop budget calculator, pos for hardware shop kenya, hardware inventory software kenya{% endblock %}
+
+{% block extra_css %}
+<style>
+  .wb-wrap{max-width:820px;margin:0 auto;padding:0 18px 60px;line-height:1.7;color:#2b2233}
+  .wb-hero{padding:48px 0 18px}
+  .wb-hero h1{font-size:clamp(1.8rem,4.5vw,2.6rem);line-height:1.2;margin:0 0 14px}
+  .wb-meta{color:#7a6f85;font-size:.92rem;margin-bottom:22px}
+  .wb-answer{background:#f6f0fa;border-left:5px solid #5b2a86;border-radius:10px;padding:18px 20px;margin:18px 0 30px}
+  .wb-answer strong{color:#5b2a86}
+  .wb-wrap h2{font-size:1.5rem;margin:40px 0 12px;line-height:1.3}
+  .wb-wrap h3{font-size:1.15rem;margin:24px 0 8px}
+  .wb-wrap a{color:#5b2a86}
+  .wb-toc{background:#fff;border:1px solid #e6dcef;border-radius:12px;padding:14px 18px;font-size:.95rem}.wb-toc ol{margin:8px 0 0;padding-left:20px}.wb-toc a{text-decoration:none}
+  .wb-ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+  .wb-card{border-radius:12px;padding:16px 18px;border:1px solid #e6dcef;background:#fff}
+  .wb-card.before{background:#fff5f5;border-color:#f3cccc}
+  .wb-card.after{background:#f1faf4;border-color:#c5e6d0}
+  .wb-card h4{margin:0 0 8px;font-size:1rem}
+  .wb-card ul{margin:0;padding-left:18px}
+  .wb-tw{overflow-x:auto}
+  .wb-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem}
+  .wb-table th,.wb-table td{border:1px solid #e6dcef;padding:10px;text-align:left;vertical-align:top}
+  .wb-table th{background:#f6f0fa}
+  .wb-table .n{text-align:right;white-space:nowrap}
+  .wb-note{color:#7a6f85;font-size:.88rem}
+  .wb-tool{background:#faf7fd;border:1px solid #e6dcef;border-radius:14px;padding:20px;margin:28px 0}
+  .wb-tool label{display:block;font-weight:600;margin:0;font-size:.9rem}
+  .wb-tool input{width:100%;padding:10px 12px;margin-top:4px;border:1px solid #cdbddb;border-radius:8px;font-size:1rem;box-sizing:border-box}
+  .wb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .wb-presets{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+  .wb-presets button{font:inherit;padding:8px 16px;border:2px solid #5b2a86;background:#fff;color:#5b2a86;border-radius:999px;cursor:pointer;font-weight:600}
+  .wb-presets button[aria-pressed="true"]{background:#5b2a86;color:#fff}
+  .wb-out{margin-top:18px;background:#fff;border:1px solid #e6dcef;border-radius:12px;padding:16px}
+  .wb-total{font-size:clamp(1.8rem,6vw,2.4rem);font-weight:700;color:#5b2a86;line-height:1.1}
+  .wb-bar{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:14px 0 10px;background:#e6dcef}
+  .wb-legend{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:4px}
+  .wb-legend li{display:flex;justify-content:space-between;gap:10px;font-size:.93rem}
+  .wb-legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px}
+  .wb-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:12px 0}
+  .wb-stat div{background:#f6f0fa;border-radius:8px;padding:10px 12px;font-size:.9rem}
+  .wb-stat b{display:block;font-size:1.15rem;color:#5b2a86}
+  .wb-flag{border-left:4px solid #e0a020;padding:6px 12px;background:#fff8e8;font-size:.92rem;margin-top:8px}
+  .wb-price{display:flex;flex-wrap:wrap;align-items:center;gap:18px;background:#f6f0fa;border:2px solid #5b2a86;border-radius:14px;padding:20px 22px;margin:22px 0}
+  .wb-price .amt{font-size:2.2rem;font-weight:800;color:#5b2a86;line-height:1}
+  .wb-price .amt small{font-size:1rem;font-weight:600}
+  .wb-price ul{margin:0;padding-left:18px;flex:1 1 240px}
+  .wb-cta{background:#5b2a86;color:#fff;border-radius:16px;padding:28px 24px;margin:36px 0;text-align:center}
+  .wb-cta h2{color:#fff;margin:0 0 10px}
+  .wb-cta p{margin:0 0 18px;opacity:.95}
+  .wb-btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;margin:4px}
+  .wb-wrap .wb-btn.primary{background:#fff;color:#5b2a86}
+  .wb-wrap .wb-btn.wa{background:#25d366;color:#fff}
+  .wb-faq details{border:1px solid #e6dcef;border-radius:10px;padding:12px 16px;margin-bottom:10px;background:#fff}
+  .wb-faq summary{font-weight:600;cursor:pointer}
+  .wb-keep a{display:block;padding:10px 0;border-bottom:1px solid #eee;text-decoration:none;font-weight:600}
+  .wb-wrap :focus-visible{outline:3px solid #e0a020;outline-offset:2px}
+  @media(max-width:640px){.wb-ba{grid-template-columns:1fr}}
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="wb-wrap">
+
+  <header class="wb-hero">
+    <h1>How Much Does It Cost to Start a Hardware Shop in Kenya?</h1>
+    <p class="wb-meta">Hardware shop start-up guide for Kenya &middot; By Ruo System &middot; Updated <time datetime="2026-12-18">18 December 2026</time></p>
+    <div class="wb-answer">
+      <strong>Short answer:</strong> a small hardware shop in a rural or peri-urban town can open with about <strong>KSh 200,000 to 500,000</strong>. A medium shop in a county town needs roughly <strong>KSh 500,000 to 2 million</strong>, and a builder-focused shop with a yard needs millions. Around 60 to 70% of that money goes into stock, which is exactly why you need a way to track it.
+    </div>
+    <nav aria-label="In this guide" class="wb-toc">
+      <strong>In this guide</strong>
+      <ol>
+        <li><a href="#capital">Start-up capital by shop size</a></li>
+        <li><a href="#costs">The costs, line by line</a></li>
+        <li><a href="#calculator">Start-up budget calculator</a></li>
+        <li><a href="#samples">Three sample budgets</a></li>
+        <li><a href="#software">Why you need stock management software</a></li>
+        <li><a href="#pricing">Ruo System pricing</a></li>
+        <li><a href="#lean">How to start leaner</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <h2 id="capital">Start-up capital by shop size</h2>
+  <div class="wb-tw"><table class="wb-table">
+    <thead><tr><th>Shop type</th><th class="n">Typical start-up capital</th></tr></thead>
+    <tbody>
+      <tr><td>Small shop, rural or peri-urban town</td><td class="n">KSh 200,000 to 500,000</td></tr>
+      <tr><td>Medium shop in a county town</td><td class="n">KSh 500,000 to 2 million</td></tr>
+      <tr><td>Lean neighbourhood shop (owner plus one assistant)</td><td class="n">About KSh 2.14 million</td></tr>
+      <tr><td>Standard builder-focused shop</td><td class="n">About KSh 6.34 million</td></tr>
+    </tbody>
+  </table></div>
+  <p class="wb-note">Ranges come from published estimates by Huduma Global and BusinessPlans.co.ke, as compiled by Business Radar (October 2026). They are planning figures, not quotes. Your location, rent and the brands you stock will move them.</p>
+
+  <p>A common split is 60 to 70% on stock, 15 to 20% on rent and deposit, 5 to 10% on shelving and setup, and the rest on licences and working capital. Hardware ties up cash in heavy stock, so how you split the money matters as much as the total.</p>
+  <div class="wb-ba">
+    <div class="wb-card before">
+      <h4>Everything into stock</h4>
+      <ul><li>Shelves full, till empty</li><li>No cash for rent in month 2</li><li>Forced to sell at a loss to raise cash</li></ul>
+    </div>
+    <div class="wb-card after">
+      <h4>Balanced budget</h4>
+      <ul><li>Fast movers stocked first</li><li>2 to 3 months of rent and pay set aside</li><li>Room to reorder when prices move</li></ul>
+    </div>
+  </div>
+
+  <h2 id="costs">The costs, line by line</h2>
+
+  <h3>1. Stock (the biggest cost)</h3>
+  <p>Start with fast movers: cement, steel, roofing, nails, wire, plumbing and electrical fittings. Here is a 2026 price snapshot to size your first order. Prices change often, so get written quotes before you pay.</p>
+  <div class="wb-tw"><table class="wb-table">
+    <thead><tr><th>Item</th><th class="n">Indicative price</th></tr></thead>
+    <tbody>
+      <tr><td>Cement, 50 kg bag</td><td class="n">About KSh 750 to 850</td></tr>
+      <tr><td>Steel bar D8 (12 m)</td><td class="n">About KSh 605</td></tr>
+      <tr><td>Steel bar D10 (12 m)</td><td class="n">About KSh 920</td></tr>
+      <tr><td>Steel bar D12 (12 m)</td><td class="n">About KSh 1,335</td></tr>
+      <tr><td>Binding wire, 25 kg</td><td class="n">About KSh 4,350</td></tr>
+      <tr><td>Dumuzas iron sheet, gauge 30, 3 m</td><td class="n">About KSh 1,308 (KSh 436 per metre)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="wb-note">Steel prices are Nairobi averages from Construction Kenya (January 2026). The iron sheet price is Mabati Rolling Mills' listed rate, reported October 2026. Cement ranges from about KSh 748 for Blue Triangle after the March 2026 increase to around KSh 850 in some reports.</p>
+  <p>For scale: 100 bags of cement alone is about KSh 75,000 to 85,000. Add 50 D12 bars and you pass KSh 140,000 before you stock a single roofing sheet, pipe or tin of paint. That is why even a small shop needs KSh 200,000 or more.</p>
+
+  <h3>2. Rent and deposit</h3>
+  <p>Rent varies hugely by area. Recent 2026 listings show small shops from about KSh 11,000 to 13,000 a month on Thika Road, KSh 15,000 to 25,000 for stalls in Nairobi CBD, KSh 20,000 to 50,000 for small retail units in Kitengela and Ongata Rongai, and KSh 30,000 and up in Ruiru. Hardware also needs space to offload and store cement and steel, so budget for a bigger or more secure unit than a typical kiosk. Ask the landlord exactly how many months you must pay upfront before you sign.</p>
+
+  <h3>3. Registration, permits and taxes</h3>
+  <div class="wb-tw"><table class="wb-table">
+    <thead><tr><th>Item</th><th class="n">Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Business name registration (BRS, eCitizen)</td><td class="n">KSh 950</td></tr>
+      <tr><td>Private limited company</td><td class="n">KSh 10,650</td></tr>
+      <tr><td>KRA PIN</td><td class="n">Free</td></tr>
+      <tr><td>Nairobi permit, mini shop (1 employee, under 25 sq.m)</td><td class="n">KSh 5,000 a year</td></tr>
+      <tr><td>Nairobi permit, small shop (2 to 3 employees, 26 to 50 sq.m)</td><td class="n">KSh 10,000 a year</td></tr>
+      <tr><td>Nairobi permit, medium shop (4 to 5 employees, 50 to 300 sq.m)</td><td class="n">KSh 15,000 a year</td></tr>
+      <tr><td>Nairobi permit, large shop (over 5 employees, over 300 sq.m)</td><td class="n">KSh 25,000 a year</td></tr>
+    </tbody>
+  </table></div>
+  <p>Permit fees differ by county, and fire safety, health and advertising are charged separately. Check your own county's Finance Act. Hardware shops that sell paint, solvents or timber may also need a fire safety certificate, and scales used for selling by weight must be verified by Weights and Measures.</p>
+  <p>On tax: all businesses must issue invoices through KRA's eTIMS. Businesses with yearly sales between KSh 1 million and KSh 25 million pay turnover tax at 1.5% of gross sales, and VAT registration is required once taxable sales reach KSh 5 million. Tax rules change, so confirm the current position with KRA.</p>
+
+  <h3>4. Shelving, scale and setup</h3>
+  <p>Budget about 5 to 10% of your total for shelves, a counter, a weighing scale, signage, lockable storage and a dry area off the floor for cement. This is a planning allowance, not a quote.</p>
+
+  <h3>5. Staff and working capital</h3>
+  <p>Keep two to three months of rent, pay and running costs in reserve. Sales start slowly, and the shop still has to pay rent on a quiet week.</p>
+
+  <div class="wb-tool" id="calculator">
+    <h3 style="margin-top:0">Free tool: start-up budget calculator</h3>
+    <p style="margin:0 0 6px">Pick a shop size to fill in sensible numbers, then change anything to match your plan. The presets are illustrative planning examples, not quotes.</p>
+    <div class="wb-presets" role="group" aria-label="Shop size">
+      <button type="button" data-p="starter" aria-pressed="true">Starter</button>
+      <button type="button" data-p="standard" aria-pressed="false">Standard</button>
+      <button type="button" data-p="builder" aria-pressed="false">Builder-focused</button>
+    </div>
+    <div class="wb-grid">
+      <label>Opening stock (KSh)<input type="number" id="stock" min="0" step="1000"></label>
+      <label>Rent per month (KSh)<input type="number" id="rent" min="0" step="500"></label>
+      <label>Months of rent and deposit to pay upfront<input type="number" id="months" min="0" step="1"></label>
+      <label>Shelves, scale and setup (KSh)<input type="number" id="setup" min="0" step="1000"></label>
+      <label>Registration, permits and county fees (KSh)<input type="number" id="regs" min="0" step="500"></label>
+      <label>Paid staff (number)<input type="number" id="staff" min="0" step="1"></label>
+      <label>Pay per staff per month (KSh)<input type="number" id="wage" min="0" step="500"></label>
+      <label>Other monthly costs: power, transport, phone (KSh)<input type="number" id="other" min="0" step="500"></label>
+      <label>Months of running costs to keep as reserve<input type="number" id="res" min="0" step="1"></label>
+      <label>Average profit margin on sales (%)<input type="number" id="margin" min="1" max="100" step="1"></label>
+      <label>Money I have ready (optional, KSh)<input type="number" id="mine" min="0" step="10000"></label>
+    </div>
+    <div class="wb-out" aria-live="polite">
+      <div>Total start-up capital needed</div>
+      <div class="wb-total" id="o-total">KSh 0</div>
+      <div class="wb-bar" id="o-bar"></div>
+      <ul class="wb-legend" id="o-legend"></ul>
+      <div class="wb-stat">
+        <div>Monthly running costs<b id="o-monthly">KSh 0</b></div>
+        <div>Sales needed each month to cover them<b id="o-be">KSh 0</b></div>
+        <div>That is about, per day (30 days)<b id="o-day">KSh 0</b></div>
+      </div>
+      <div class="wb-flag" id="o-flag"></div>
+      <div class="wb-flag" id="o-gap" hidden></div>
+    </div>
+    <p class="wb-note" style="margin:12px 0 0">Break-even divides monthly running costs by your margin. Cement and steel usually earn less than roofing, plumbing and electrical items, so try a lower margin if you sell mostly heavy materials.</p>
+  </div>
+
+  <h2 id="samples">Three sample budgets</h2>
+  <div class="wb-tw"><table class="wb-table">
+    <thead><tr><th>Item (KSh)</th><th class="n">Starter</th><th class="n">Standard</th><th class="n">Builder-focused</th></tr></thead>
+    <tbody>
+      <tr><td>Opening stock</td><td class="n">270,000</td><td class="n">900,000</td><td class="n">3,200,000</td></tr>
+      <tr><td>Rent and deposit</td><td class="n">45,000</td><td class="n">135,000</td><td class="n">400,000</td></tr>
+      <tr><td>Shelves, scale and setup</td><td class="n">30,000</td><td class="n">90,000</td><td class="n">350,000</td></tr>
+      <tr><td>Registration and permits</td><td class="n">15,000</td><td class="n">30,000</td><td class="n">100,000</td></tr>
+      <tr><td>Cash reserve</td><td class="n">70,000</td><td class="n">288,000</td><td class="n">660,000</td></tr>
+      <tr><th>Total</th><th class="n">430,000</th><th class="n">1,443,000</th><th class="n">4,710,000</th></tr>
+    </tbody>
+  </table></div>
+  <p class="wb-note">Illustrative examples built from the published ranges above. Your rent, wages and stock mix will differ.</p>
+
+  <h2 id="software">Most of your money sits on the shelves, so you need to track it</h2>
+  <p>Look at the table again. In every budget, <strong>stock is more than 60% of the money you put in</strong>. In the Standard example that is KSh 900,000 of cement, steel, pipes, paint and fittings sitting in your shop. Every bag that is sold and not recorded, every bar that goes missing and every item that is sold below cost is your capital walking out the door.</p>
+  <p>Hardware makes this harder than most shops. You sell by the piece, by the kg (nails, wire), by the metre (pipes, cable, timber) and on credit to fundis and contractors. A notebook cannot tell you at 4 pm what you have left, what is owed to you, or which items earn your profit. That is why a hardware shop needs a stock management system from day one.</p>
+
+  <div class="wb-ba">
+    <div class="wb-card before">
+      <h4>Notebook and memory</h4>
+      <ul><li>Stock "about right" at best</li><li>Credit forgotten or disputed</li><li>Staff can sell below cost unnoticed</li><li>You only find the loss at month end</li></ul>
+    </div>
+    <div class="wb-card after">
+      <h4>With Ruo System</h4>
+      <ul><li>Stock reduces with every sale</li><li>Every credit sale recorded by customer</li><li>Prices set once, same for every cashier</li><li>Daily sales and stock visible anytime</li></ul>
+    </div>
+  </div>
+
+  <h3>What Ruo System does for a hardware shop</h3>
+  <p>Ruo System is a cloud POS and inventory system built for Kenyan retail shops, including hardware shops.</p>
+  <div class="wb-tw"><table class="wb-table">
+    <thead><tr><th>Feature</th><th>What it does for you</th></tr></thead>
+    <tbody>
+      <tr><td>Stock management</td><td>Receive stock, see what you have left, and spot slow movers before cash gets stuck.</td></tr>
+      <tr><td>Sell by kg or metre</td><td>Quantities accept decimals, so you can sell 2.5 kg of nails or 3.5 m of pipe and stock drops by the exact amount.</td></tr>
+      <tr><td>Point of sale</td><td>Fast checkout with barcode scanning, so cashiers do not guess prices.</td></tr>
+      <tr><td>Invoicing and receipts</td><td>Issue invoices and print receipts for contractors and walk-in customers.</td></tr>
+      <tr><td>Credit sales</td><td>Record what each fundi or contractor owes so nothing is forgotten.</td></tr>
+      <tr><td>Sales and profit reports</td><td>See daily sales and which products make you money. Admins see profit; managers get the dashboard without it.</td></tr>
+      <tr><td>Staff roles</td><td>Give cashiers, managers and admins the access they need and nothing more.</td></tr>
+      <tr><td>Works on your phone</td><td>Cloud based and installable on your phone, so you can check the shop when you are away.</td></tr>
+    </tbody>
+  </table></div>
+  <p>For the full hardware picture, read how a POS fixes <a href="/blog/hardware-shop-stock-never-adds-up">stock that never adds up</a> and see our page on <a href="https://www.ruosystem.co.ke/services/pos-for-hardware-shops-in-kenya">POS for hardware shops in Kenya</a>.</p>
+
+  <h2 id="pricing">Ruo System pricing</h2>
+  <div class="wb-price">
+    <div class="amt">KSh 2,000<small> per month</small></div>
+    <ul>
+      <li>Stock management, POS and invoicing</li>
+      <li>Credit tracking, reports and staff roles</li>
+      <li>Free demo to try before you subscribe</li>
+    </ul>
+  </div>
+  <p>That is KSh 24,000 a year. In the Standard example above, it is under 2% of your start-up budget. As an illustration, if stock leaks cost you just 3% of KSh 900,000, that is KSh 27,000, which is more than a full year of Ruo. The point of the system is to stop those leaks and to show you exactly where your capital is.</p>
+
+  <div class="wb-cta">
+    <h2>Protect your biggest cost: your stock</h2>
+    <p>Open your hardware shop with a system that counts every bag, bar and metre. Try the Ruo demo now, or message us and we will help you set up your products.</p>
+    <a class="wb-btn primary" href="https://pos-10-production.up.railway.app/auth/demo">Try the Ruo demo</a>
+    <a class="wb-btn wa" href="https://wa.me/254714675719?text=Hi%20Ruo%2C%20I%27m%20starting%20a%20hardware%20shop%20and%20want%20to%20see%20how%20Ruo%20works.">Chat with us on WhatsApp</a>
+  </div>
+
+  <h2>Costs new hardware owners forget</h2>
+  <ul>
+    <li><strong>Credit to fundis and contractors.</strong> Unpaid accounts are one of the most common reasons small hardware shops fail. Give credit only to trusted buyers, with written terms, and record every sale.</li>
+    <li><strong>Price swings.</strong> Cement rose from about KSh 650 in December 2022 to about KSh 850 in December 2025. Old prices on your shelf labels can hide that you are selling below your new buying cost.</li>
+    <li><strong>Shrinkage.</strong> Nails by the kg, wire by the metre and loose fittings go missing unless you count.</li>
+    <li><strong>Delivery.</strong> Builders expect delivery. Budget for a pick-up hire or a transport partner.</li>
+    <li><strong>Slow movers.</strong> Cash tied up in items that sell once a quarter cannot pay rent. Reorder your top 20 items before they run out.</li>
+  </ul>
+
+  <h2 id="lean">How to start leaner</h2>
+  <ul>
+    <li>Open with fast movers only, then widen the range as sales show what your area buys.</li>
+    <li>Buy from wholesalers or direct from manufacturers, and get quotes from at least three suppliers.</li>
+    <li>Choose a location near active construction, with loading space and dry, lockable storage.</li>
+    <li>Take payment by M-Pesa till so your records stay clean.</li>
+    <li>Use a POS from your first sale, so your records start clean from day one.</li>
+  </ul>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <div class="wb-faq">
+    <details><summary>How much do I need to start a small hardware shop in Kenya?</summary><p>Published estimates put a small shop at about KSh 200,000 to 500,000, mostly for stock, plus rent and permits. Medium shops in county towns need roughly KSh 500,000 to 2 million.</p></details>
+    <details><summary>Can I start a hardware shop with KSh 100,000?</summary><p>It is below the published range for a small shop. You could open with a small range of fast movers such as nails, wire, fittings and paint, but you will not be able to carry cement and steel in volume. Plan to grow the stock as sales come in.</p></details>
+    <details><summary>What licences does a hardware shop need?</summary><p>A registered business name or company, a KRA PIN and a county Single Business Permit. You may also need a fire safety certificate, and scales used for selling by weight must be verified by Weights and Measures.</p></details>
+    <details><summary>How much is a business permit for a hardware shop in Nairobi?</summary><p>Under the Nairobi City County Finance Act 2026, a mini shop pays KSh 5,000 a year, a small shop KSh 10,000, a medium shop KSh 15,000 and a large shop KSh 25,000. Other charges such as fire safety are separate, and other counties set their own fees.</p></details>
+    <details><summary>Is a hardware business profitable in Kenya?</summary><p>It can be in areas with active construction, but margins on cement are thin. Profit comes from volume, better-margin items like roofing, plumbing and electrical, and tight control of credit and stock.</p></details>
+    <details><summary>Do I need stock management software for a hardware shop?</summary><p>Stock is more than 60% of a typical start-up budget, so yes, it is worth tracking from day one. A system like Ruo System shows what you have left, records credit sales and stops stock leaking away unnoticed.</p></details>
+    <details><summary>How much does Ruo System cost?</summary><p>Ruo System subscription is KSh 2,000 per month. You can try the demo first.</p></details>
+    <details><summary>Can I sell by kg or metre in Ruo System?</summary><p>Yes. Quantities accept decimals, so you can sell 2.5 kg of nails or 3.5 m of pipe and your stock reduces by the exact amount.</p></details>
+  </div>
+
+  <h2>Keep reading</h2>
+  <div class="wb-keep">
+    <a href="https://www.ruosystem.co.ke/services/pos-for-hardware-shops-in-kenya">POS for hardware shops in Kenya</a>
+    <!-- Update these hrefs to your real blog slugs -->
+    <a href="/blog/hardware-shop-stock-never-adds-up">Why your hardware shop stock never adds up (and how a POS fixes it)</a>
+    <a href="/blog/mistakes-buying-pos-hardware-shop">5 mistakes to avoid when buying a POS for your hardware shop</a>
+    <a href="/blog/what-does-a-pos-system-do">What does a POS system do?</a>
+  </div>
+
+  <div class="wb-cta">
+    <h2>Ready to run your hardware shop with a clear picture of stock and cash?</h2>
+    <p>See how Ruo System works on a live demo, or message us and we will walk you through it. Plans are KSh 2,000 per month.</p>
+    <a class="wb-btn primary" href="https://pos-10-production.up.railway.app/auth/demo">Try the Ruo demo</a>
+    <a class="wb-btn wa" href="https://wa.me/254714675719">WhatsApp Ruo</a>
+  </div>
+
+  <p class="wb-note">Sources: <a href="https://businessradar.co.ke/how-to-start-hardware-business-kenya/" rel="nofollow noopener">Business Radar hardware guide</a>, <a href="https://hudumaglobal.com/blog/how-to-start-hardware-building-materials-store-kenya" rel="nofollow noopener">Huduma Global</a>, <a href="https://www.constructionkenya.com/9613/steel-bar-prices-kenya/" rel="nofollow noopener">Construction Kenya steel prices</a>, <a href="https://businessradar.co.ke/full-list-of-different-types-of-dumu-zas-mabati-and-their-cost/" rel="nofollow noopener">Dumuzas prices</a>, <a href="https://businesstoday.co.ke/eapc-raises-cement-prices-by-ksh10/" rel="nofollow noopener">EAPC cement price</a>, <a href="https://paybillke.com/guides/single-business-permit-kenya-2026" rel="nofollow noopener">Nairobi permit fees</a>, <a href="https://brs.go.ke/fee-schedule-companies-registry/" rel="nofollow noopener">BRS fee schedule</a>, <a href="https://www.kra.go.ke/images/publications/Everything-About-Turnover-Tax.pdf" rel="nofollow noopener">KRA turnover tax</a>. Figures checked December 2026; confirm current prices and fees before you commit money.</p>
+
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How Much Does It Cost to Start a Hardware Shop in Kenya? (2026)",
+  "description": "Hardware shop start-up costs in Kenya: stock, rent, permits and working capital, with 2026 prices and a free budget calculator.",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "author": {"@type": "Organization", "name": "Ruo System", "url": "https://www.ruosystem.co.ke"},
+  "publisher": {"@type": "Organization", "name": "Ruo System", "url": "https://www.ruosystem.co.ke"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"How much do I need to start a small hardware shop in Kenya?","acceptedAnswer":{"@type":"Answer","text":"Published estimates put a small shop at about KSh 200,000 to 500,000, mostly for stock, plus rent and permits. Medium shops in county towns need roughly KSh 500,000 to 2 million."}},
+    {"@type":"Question","name":"Can I start a hardware shop with KSh 100,000?","acceptedAnswer":{"@type":"Answer","text":"It is below the published range for a small shop. You could open with a small range of fast movers such as nails, wire, fittings and paint, but you will not be able to carry cement and steel in volume."}},
+    {"@type":"Question","name":"What licences does a hardware shop need?","acceptedAnswer":{"@type":"Answer","text":"A registered business name or company, a KRA PIN and a county Single Business Permit. You may also need a fire safety certificate, and scales used for selling by weight must be verified by Weights and Measures."}},
+    {"@type":"Question","name":"How much is a business permit for a hardware shop in Nairobi?","acceptedAnswer":{"@type":"Answer","text":"Under the Nairobi City County Finance Act 2026, a mini shop pays KSh 5,000 a year, a small shop KSh 10,000, a medium shop KSh 15,000 and a large shop KSh 25,000. Other charges such as fire safety are separate."}},
+    {"@type":"Question","name":"Is a hardware business profitable in Kenya?","acceptedAnswer":{"@type":"Answer","text":"It can be in areas with active construction, but margins on cement are thin. Profit comes from volume, better-margin items like roofing, plumbing and electrical, and tight control of credit and stock."}},
+    {"@type":"Question","name":"Do I need stock management software for a hardware shop?","acceptedAnswer":{"@type":"Answer","text":"Stock is more than 60% of a typical start-up budget, so it is worth tracking from day one. A system like Ruo System shows what you have left, records credit sales and stops stock leaking away unnoticed."}},
+    {"@type":"Question","name":"How much does Ruo System cost?","acceptedAnswer":{"@type":"Answer","text":"Ruo System subscription is KSh 2,000 per month. You can try the demo first."}},
+    {"@type":"Question","name":"Can I sell by kg or metre in Ruo System?","acceptedAnswer":{"@type":"Answer","text":"Yes. Quantities accept decimals, so you can sell 2.5 kg of nails or 3.5 m of pipe and your stock reduces by the exact amount."}}
+  ]
+}
+</script>
+
+<script>
+(function () {
+  var P = {
+    starter:  { stock: 270000,  rent: 15000,  months: 3, setup: 30000,  regs: 15000,  staff: 1, wage: 15000, other: 5000,  res: 2, margin: 15 },
+    standard: { stock: 900000,  rent: 45000,  months: 3, setup: 90000,  regs: 30000,  staff: 2, wage: 18000, other: 15000, res: 3, margin: 15 },
+    builder:  { stock: 3200000, rent: 100000, months: 4, setup: 350000, regs: 100000, staff: 4, wage: 20000, other: 40000, res: 3, margin: 15 }
+  };
+  var ids = ['stock','rent','months','setup','regs','staff','wage','other','res','margin','mine'];
+  var el = {}; ids.forEach(function (k) { el[k] = document.getElementById(k); });
+  function n(k) { var x = parseFloat(el[k].value); return isNaN(x) || x < 0 ? 0 : x; }
+  function f(x) { return 'KSh ' + Math.round(x).toLocaleString('en-KE'); }
+  function t(id, s) { document.getElementById(id).textContent = s; }
+
+  function calc() {
+    var rentUp = n('rent') * n('months');
+    var monthly = n('rent') + n('staff') * n('wage') + n('other');
+    var reserve = monthly * n('res');
+    var parts = [
+      ['Stock', n('stock'), '#5b2a86'],
+      ['Rent and deposit', rentUp, '#8f63b8'],
+      ['Shelves and setup', n('setup'), '#c9a4d8'],
+      ['Registration and permits', n('regs'), '#e0a020'],
+      ['Cash reserve', reserve, '#7c8794']
+    ];
+    var total = parts.reduce(function (a, p) { return a + p[1]; }, 0);
+    t('o-total', f(total));
+    var bar = document.getElementById('o-bar'), lg = document.getElementById('o-legend');
+    bar.innerHTML = ''; lg.innerHTML = '';
+    parts.forEach(function (p) {
+      var pct = total ? p[1] / total * 100 : 0;
+      var s = document.createElement('span');
+      s.style.cssText = 'width:' + pct + '%;background:' + p[2];
+      bar.appendChild(s);
+      var li = document.createElement('li');
+      var l = document.createElement('span'), i = document.createElement('i');
+      i.style.background = p[2];
+      l.appendChild(i); l.appendChild(document.createTextNode(p[0]));
+      var r = document.createElement('span');
+      r.textContent = f(p[1]) + ' (' + Math.round(pct) + '%)';
+      li.appendChild(l); li.appendChild(r); lg.appendChild(li);
+    });
+    var m = Math.max(n('margin'), 1) / 100;
+    var be = monthly / m;
+    t('o-monthly', f(monthly)); t('o-be', f(be)); t('o-day', f(be / 30));
+
+    var share = total ? n('stock') / total * 100 : 0, msg;
+    if (!total) msg = 'Enter your numbers to see the split.';
+    else if (share < 55) msg = 'Stock is ' + Math.round(share) + '% of your budget. Published guides suggest about 60 to 70%. A thin range can push builders to a competitor.';
+    else if (share > 75) msg = 'Stock is ' + Math.round(share) + '% of your budget. Published guides suggest about 60 to 70%. You may run short of cash for rent and pay.';
+    else msg = 'Stock is ' + Math.round(share) + '% of your budget, in line with the 60 to 70% rule of thumb. That money needs tracking: see the stock management section below.';
+    t('o-flag', msg);
+
+    var gap = document.getElementById('o-gap'), mine = n('mine');
+    if (mine > 0) {
+      gap.hidden = false;
+      gap.textContent = mine >= total ? 'You have ' + f(mine - total) + ' more than this plan needs.' : 'You are ' + f(total - mine) + ' short. Lower the stock or rent figure, or start with fewer product lines.';
+    } else { gap.hidden = true; }
+  }
+
+  function load(name) {
+    var d = P[name];
+    Object.keys(d).forEach(function (k) { el[k].value = d[k]; });
+    Array.prototype.forEach.call(document.querySelectorAll('.wb-presets button'), function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-p') === name ? 'true' : 'false');
+    });
+    calc();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.wb-presets button'), function (b) {
+    b.addEventListener('click', function () { load(b.getAttribute('data-p')); });
+  });
+  ids.forEach(function (k) { el[k].addEventListener('input', calc); });
+  load('starter');
+})();
+</script>
+{% endblock %}

@@ -362,3 +362,10 @@ async def article(request: Request):
         context={}
     )
 
+@app.get("/blog/how-much-does-it-cost-to-start-a-hardware-shop-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="hardware-shop-startup-cost-kenya.html",
+        context={}
+    )
