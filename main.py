@@ -369,3 +369,11 @@ async def article(request: Request):
         name="hardware-shop-startup-cost-kenya.html",
         context={}
     )
+
+@app.get("/blog/how-your-sales-records-qualify-you-for-a-business-loan-in-kenya")
+async def article(request: Request):
+    return templates.TemplateResponse(
+        request=request,
+        name="records_business_loan_kenya.html",
+        context={}
+    )
